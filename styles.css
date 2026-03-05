@@ -1,0 +1,65 @@
+/* General */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #fddb92, #d1fdff); /* colorful gradient background */
+    color: #333;
+}
+
+/* Navbar */
+.navbar.custom-navbar {
+    background: #ff6f61; /* coral red */
+}
+
+.nav-line {
+    height: 8px;
+    background-color: #ffd700; /* bright gold line */
+    width: 100%;
+}
+
+/* Cards */
+.card.inventory-card {
+    border-radius: 20px;
+    background: linear-gradient(145deg, #ffecd2, #fcb69f); /* pastel gradient cards */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card.inventory-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+.btn-primary-custom {
+    background-color: #ff4500; /* bright orange-red */
+    border: none;
+    font-weight: 600;
+    color: #fff;
+}
+
+.btn-primary-custom:hover {
+    background-color: #ff6347; /* tomato */
+}
+
+/* Section title */
+.section-title {
+    color: #ff4500;
+    font-weight: 700;
+}
+
+/* List Group */
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+    font-size: 16px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    background: #fff8e7; /* light warm color for items */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .inventory-card {
+        margin-bottom: 20px;
+    }
+}
